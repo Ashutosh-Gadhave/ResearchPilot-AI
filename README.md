@@ -231,7 +231,8 @@ ResearchPilot-AI/
 ## 💻 Prerequisites & Setup Instructions
 
 ### 1. Prerequisites
-- **Python**: Version 3.10 or higher
+- **Git**: To clone the repository
+- - **Python**: Version 3.10 or higher
 - **SerpApi Key**: Obtained from [serpapi.com](https://serpapi.com)
 - **Gemini API Key**: Obtained from [Google AI Studio](https://aistudio.google.com)
 
@@ -240,7 +241,8 @@ ResearchPilot-AI/
 #### Windows (PowerShell)
 ```powershell
 # Navigate to project root
-cd d:\ResearchPilot-AI
+git clone https://github.com/Ashutosh-Gadhave/ResearchPilot-AI.git
+cd ResearchPilot-AI
 
 # Create virtual environment
 python -m venv .venv
@@ -255,9 +257,11 @@ pip install -r requirements.txt
 #### Linux / macOS
 ```bash
 # Navigate to project root
-cd /path/to/ResearchPilot-AI
+git clone https://github.com/Ashutosh-Gadhave/ResearchPilot-AI.git
+cd ResearchPilot-AI
 
 # Create virtual environment
+python3 -m venv .venv
 source .venv/bin/activate
 
 # Install required dependencies
@@ -303,16 +307,14 @@ python scripts/watchlist_runner.py
 
 ## 🧪 Running Automated Unit Tests
 
-ResearchPilot AI includes a comprehensive test suite covering all modules:
+The repository includes a unit test suite:
 
 ```bash
 python -m unittest discover tests -v
 ```
 
 ### Test Suite Status
-- **Total Passing Tests**: **52 unit tests** (0 failures, 0 errors).
-- **Execution Speed**: ~0.15 seconds.
-- **Isolation**: All unit tests utilize mocked external services (SerpApi and Gemini API endpoints) to ensure fast, offline, and deterministic test runs without consuming API quota.
+The previous README reported 52 passing unit tests in approximately 0.15 seconds and mocked external services. These results were not independently verified for this documentation update; run the suite above for current results. Mocked tests do not establish live API behavior.
 
 ---
 
